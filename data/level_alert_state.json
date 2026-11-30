@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "triggered": {
     "NQ": [],
     "DXY": [
-      "Prior Week High"
+      "Prior Day High"
     ],
     "GOLD_FUT": [],
     "GOLD_SPOT": [],
@@ -12,12 +12,16 @@
     "OIL_FUT": [],
     "EURUSD": [],
     "GBPUSD": [
-      "Prior Day Low",
-      "Prior Week Close"
+      "Prior Day Low"
     ],
-    "USDJPY": [],
+    "USDJPY": [
+      "Prior Day High",
+      "Prior Week High"
+    ],
     "BTC": [],
     "US10Y_YIELD": [],
-    "US10Y_NOTE_FUT": []
+    "US10Y_NOTE_FUT": [
+      "Prior Week Low"
+    ]
   }
 }
