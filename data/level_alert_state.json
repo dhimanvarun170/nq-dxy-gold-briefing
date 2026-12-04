@@ -4,7 +4,8 @@
     "NQ": [],
     "DXY": [
       "Prior Day High",
-      "Prior Day Close"
+      "Prior Day Close",
+      "Prior Day Low"
     ],
     "GOLD_FUT": [
       "Prior Week High"
@@ -14,9 +15,13 @@
     ],
     "SILVER_FUT": [],
     "SILVER_SPOT": [],
-    "OIL_FUT": [],
+    "OIL_FUT": [
+      "Prior Month Close"
+    ],
     "EURUSD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Day High",
+      "Prior Day Close"
     ],
     "GBPUSD": [
       "Prior Day Low"
