@@ -4,22 +4,40 @@
     "NQ": [
       "Prior Week Low"
     ],
-    "DXY": [],
-    "GOLD_FUT": [],
-    "GOLD_SPOT": [],
+    "DXY": [
+      "Prior Day Low",
+      "Prior Month High"
+    ],
+    "GOLD_FUT": [
+      "Prior Day Close",
+      "Prior Week Close"
+    ],
+    "GOLD_SPOT": [
+      "Prior Day Close",
+      "Prior Week Close"
+    ],
     "SILVER_FUT": [],
     "SILVER_SPOT": [],
     "OIL_FUT": [],
-    "EURUSD": [],
-    "GBPUSD": [],
+    "EURUSD": [
+      "Prior Month Low"
+    ],
+    "GBPUSD": [
+      "Prior Day High"
+    ],
     "USDJPY": [
       "Prior Day Close",
-      "Prior Week Close"
+      "Prior Week Close",
+      "Prior Day Low",
+      "Prior Month High"
     ],
     "BTC": [],
     "US10Y_YIELD": [
       "Prior Day Low"
     ],
-    "US10Y_NOTE_FUT": []
+    "US10Y_NOTE_FUT": [
+      "Prior Day Close",
+      "Prior Week Close"
+    ]
   }
 }
