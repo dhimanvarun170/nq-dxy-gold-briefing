@@ -2,7 +2,10 @@
   "date": "2026-12-09",
   "triggered": {
     "NQ": [],
-    "DXY": [],
+    "DXY": [
+      "Prior Day Low",
+      "Prior Month High"
+    ],
     "GOLD_FUT": [
       "Prior Day Low"
     ],
@@ -12,7 +15,8 @@
     "SILVER_FUT": [],
     "SILVER_SPOT": [],
     "OIL_FUT": [
-      "Prior Month Close"
+      "Prior Month Close",
+      "Prior Week Close"
     ],
     "EURUSD": [
       "Prior Day High",
@@ -33,7 +37,8 @@
     ],
     "US10Y_NOTE_FUT": [
       "Prior Day Low",
-      "Prior Week Close"
+      "Prior Week Close",
+      "Prior Day Close"
     ]
   }
 }
