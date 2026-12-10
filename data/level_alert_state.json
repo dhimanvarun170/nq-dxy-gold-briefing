@@ -18,12 +18,18 @@
       "Prior Day Close"
     ],
     "EURUSD": [],
-    "GBPUSD": [],
+    "GBPUSD": [
+      "Prior Week Low"
+    ],
     "USDJPY": [
       "Prior Week Close"
     ],
     "BTC": [],
-    "US10Y_YIELD": [],
-    "US10Y_NOTE_FUT": []
+    "US10Y_YIELD": [
+      "Prior Day Low"
+    ],
+    "US10Y_NOTE_FUT": [
+      "Prior Day Close"
+    ]
   }
 }
