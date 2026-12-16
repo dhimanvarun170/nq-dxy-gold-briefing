@@ -6,8 +6,12 @@
       "Prior Day High",
       "Prior Day Close"
     ],
-    "GOLD_FUT": [],
-    "GOLD_SPOT": [],
+    "GOLD_FUT": [
+      "Prior Day Low"
+    ],
+    "GOLD_SPOT": [
+      "Prior Day Low"
+    ],
     "SILVER_FUT": [
       "Prior Month Close"
     ],
@@ -33,7 +37,8 @@
       "Prior Day Close",
       "Prior Week High",
       "Prior Day Low",
-      "Prior Week Close"
+      "Prior Week Close",
+      "Prior Month Close"
     ]
   }
 }
