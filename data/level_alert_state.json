@@ -7,10 +7,12 @@
       "Prior Week Close"
     ],
     "GOLD_FUT": [
-      "Prior Month Close"
+      "Prior Month Close",
+      "Prior Week Low"
     ],
     "GOLD_SPOT": [
-      "Prior Month Close"
+      "Prior Month Close",
+      "Prior Week Low"
     ],
     "SILVER_FUT": [
       "Prior Month Close"
