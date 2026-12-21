@@ -12,15 +12,23 @@
     "GOLD_SPOT": [
       "Prior Month Close"
     ],
-    "SILVER_FUT": [],
-    "SILVER_SPOT": [],
+    "SILVER_FUT": [
+      "Prior Month Close"
+    ],
+    "SILVER_SPOT": [
+      "Prior Month Close"
+    ],
     "OIL_FUT": [],
     "EURUSD": [],
     "GBPUSD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Day Close",
+      "Prior Week Close"
     ],
     "USDJPY": [
-      "Prior Day High"
+      "Prior Day High",
+      "Prior Day Close",
+      "Prior Week Close"
     ],
     "BTC": [],
     "US10Y_YIELD": [
