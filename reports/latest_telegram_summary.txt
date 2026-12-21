@@ -1,14 +1,14 @@
-📊 Asia Pre-Session — 2026-12-21
+📊 NY Pre-Session — 2026-12-21
 
-NQ: BULLISH (28,160.00)
-DXY: NEUTRAL (106.28)
-Gold: NEUTRAL (3,678.50)
+NQ: BULLISH (28,179.75)
+DXY: NEUTRAL (106.20)
+Gold: BEARISH (3,636.30)
 10Y yield: RISING
 
 FINAL STANCE: NEUTRAL / WAIT - mixed signals, let price confirm
 
-Full report: https://github.com/dhimanvarun170/nq-dxy-gold-briefing/blob/main/reports/2026-12-21-asia.md
+Full report: https://github.com/dhimanvarun170/nq-dxy-gold-briefing/blob/main/reports/2026-12-21-ny.md
 
 Top setups:
-- GBP/USD: BEARISH -> Prior Day Low (+0.00 away)
-- EUR/USD: BEARISH -> Prior Week Low (+0.00 away)
+- EUR/USD: BEARISH -> Prior Day Close (-0.00 away)
+- GBP/USD: BEARISH -> Prior Day High (-0.00 away)
