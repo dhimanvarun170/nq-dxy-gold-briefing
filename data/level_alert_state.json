@@ -25,7 +25,8 @@
     ],
     "GBPUSD": [
       "Prior Day Low",
-      "Prior Day Close"
+      "Prior Day Close",
+      "Prior Week Close"
     ],
     "USDJPY": [
       "Prior Day Close",
