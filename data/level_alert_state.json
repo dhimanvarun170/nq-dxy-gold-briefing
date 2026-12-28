@@ -17,7 +17,8 @@
     "EURUSD": [
       "Prior Day Low",
       "Prior Day Close",
-      "Prior Week Close"
+      "Prior Week Close",
+      "Prior Week Low"
     ],
     "GBPUSD": [
       "Prior Day Low",
@@ -27,7 +28,8 @@
     "USDJPY": [],
     "BTC": [],
     "US10Y_YIELD": [
-      "Prior Day Close"
+      "Prior Day Close",
+      "Prior Day High"
     ],
     "US10Y_NOTE_FUT": [
       "Prior Day High",
