@@ -1,0 +1,1002 @@
+{
+  "meta": {
+    "session": "ny",
+    "session_label": "NY Pre-Session",
+    "session_window_utc": "12:00-21:00",
+    "generated_at_utc": "2026-12-28T23:12:07.303426+00:00",
+    "generated_at_display_tz": "2026-12-29T04:42:07.303426+05:30",
+    "display_timezone": "Asia/Kolkata"
+  },
+  "macro": {
+    "ok": true,
+    "reason": null,
+    "high_impact_next_window": [],
+    "all_upcoming_next_window": [
+      {
+        "title": "HPI m/m",
+        "country": "USD",
+        "impact": "Low",
+        "time_utc": "2026-12-29T14:00:00+00:00",
+        "forecast": "0.1%",
+        "previous": "0.0%"
+      },
+      {
+        "title": "S&P/CS Composite-20 HPI y/y",
+        "country": "USD",
+        "impact": "Low",
+        "time_utc": "2026-12-29T14:00:00+00:00",
+        "forecast": "2.4%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "API Weekly Statistical Bulletin",
+        "country": "USD",
+        "impact": "Low",
+        "time_utc": "2026-12-29T21:30:00+00:00",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "window_hours": 24
+  },
+  "instruments": {
+    "NQ": {
+      "ok": true,
+      "ticker_used": "NQ=F",
+      "last_price": 28175.0,
+      "prior_day_high": 28389.5,
+      "prior_day_low": 28057.75,
+      "prior_day_close": 28272.5,
+      "pct_change_vs_prior_close": -0.34485807763728005,
+      "htf_trend_ema8_vs_ema21": "up",
+      "swing_high_liquidity_pool": 28216.75,
+      "swing_low_liquidity_pool": 27918.25,
+      "fair_value_gaps": {
+        "bullish_fvg": {
+          "gap_low": 28137.0,
+          "gap_high": 28154.5
+        },
+        "bearish_fvg": {
+          "gap_low": 28045.75,
+          "gap_high": 28051.25
+        }
+      },
+      "bias": "neutral",
+      "gamma_data": {
+        "available": false,
+        "note": "No manual gamma/options data provided for this run (no free API exists for call/put walls, gamma flip, net GEX, max pain, or OI). Bias below is price-action-only. Paste your morning data into data/manual_overrides.json to layer it in."
+      }
+    },
+    "DXY": {
+      "ok": true,
+      "ticker_used": "DX-Y.NYB",
+      "last_price": 106.427001953125,
+      "prior_day_high": 106.36000061035156,
+      "prior_day_low": 105.97000122070312,
+      "prior_day_close": 106.05999755859375,
+      "pct_change_vs_prior_close": 0.3460347001502572,
+      "htf_trend_ema8_vs_ema21": "up",
+      "swing_high_liquidity_pool": 106.4749984741211,
+      "swing_low_liquidity_pool": 106.30400085449219,
+      "fair_value_gaps": {
+        "bullish_fvg": {
+          "gap_low": 106.43099975585938,
+          "gap_high": 106.43900299072266
+        },
+        "bearish_fvg": {
+          "gap_low": 106.41600036621094,
+          "gap_high": 106.41699981689453
+        }
+      },
+      "bias": "bullish",
+      "gamma_data": {
+        "available": false,
+        "note": "DXY has no reliable options/gamma chain (thin ICE DX options market) - price action + macro/news only, by design."
+      }
+    },
+    "GC": {
+      "ok": true,
+      "ticker_used": "GC=F",
+      "last_price": 3607.199951171875,
+      "prior_day_high": 3677.60009765625,
+      "prior_day_low": 3621.39990234375,
+      "prior_day_close": 3646.699951171875,
+      "pct_change_vs_prior_close": -1.0831711006908202,
+      "htf_trend_ema8_vs_ema21": "down",
+      "swing_high_liquidity_pool": 3613.800048828125,
+      "swing_low_liquidity_pool": 3594.10009765625,
+      "fair_value_gaps": {
+        "bullish_fvg": null,
+        "bearish_fvg": {
+          "gap_low": 3600.800048828125,
+          "gap_high": 3601.0
+        }
+      },
+      "bias": "bearish",
+      "gamma_data": {
+        "available": false,
+        "note": "No manual gamma/options data provided for this run (no free API exists for call/put walls, gamma flip, net GEX, max pain, or OI). Bias below is price-action-only. Paste your morning data into data/manual_overrides.json to layer it in."
+      }
+    }
+  },
+  "yields": {
+    "TNX": {
+      "ok": true,
+      "last_yield": 5.0360002517700195,
+      "prev_yield": 5.0279998779296875,
+      "direction": "rising"
+    }
+  },
+  "confluence_notes": [
+    "10Y yield RISING -> headwind for Gold and NQ/growth, tailwind for DXY.",
+    "DXY and Gold biases are inversely aligned (normal relationship) - supports higher-confidence conviction on both."
+  ],
+  "final_stance": "NEUTRAL / WAIT - mixed signals, let price confirm",
+  "full_watchlist": [
+    {
+      "key": "NQ",
+      "label": "Nasdaq 100 Futures",
+      "ok": true,
+      "ticker_used": "NQ=F",
+      "spot": 28175.0,
+      "bias": "neutral",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 28389.5,
+          "distance": -214.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 28057.75,
+          "distance": 117.25,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 28272.5,
+          "distance": -97.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 28389.5,
+          "distance": -214.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 27577.75,
+          "distance": 597.25,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 28272.5,
+          "distance": -97.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 28969.0,
+          "distance": -794.0,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 24976.5,
+          "distance": 3198.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 27100.5,
+          "distance": 1074.5,
+          "swept_today": false
+        }
+      ],
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound"
+    },
+    {
+      "key": "DXY",
+      "label": "US Dollar Index",
+      "ok": true,
+      "ticker_used": "DX-Y.NYB",
+      "spot": 106.427001953125,
+      "bias": "bullish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 106.36000061035156,
+          "distance": 0.0670013427734375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 105.97000122070312,
+          "distance": 0.457000732421875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 106.05999755859375,
+          "distance": 0.36700439453125,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Week High",
+          "value": 106.4800033569336,
+          "distance": -0.05300140380859375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 105.97000122070312,
+          "distance": 0.457000732421875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 106.05999755859375,
+          "distance": 0.36700439453125,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month High",
+          "value": 104.58999633789062,
+          "distance": 1.837005615234375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 101.0999984741211,
+          "distance": 5.327003479003906,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 104.38999938964844,
+          "distance": 2.0370025634765625,
+          "swept_today": false
+        }
+      ],
+      "headline": "The mighty 'AI dollar' is nearing its best year since 2022"
+    },
+    {
+      "key": "GOLD_FUT",
+      "label": "Gold Futures",
+      "ok": true,
+      "ticker_used": "GC=F",
+      "spot": 3607.199951171875,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 3677.60009765625,
+          "distance": -70.400146484375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 3621.39990234375,
+          "distance": -14.199951171875,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 3646.699951171875,
+          "distance": -39.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 3708.0,
+          "distance": -100.800048828125,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 3581.60009765625,
+          "distance": 25.599853515625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 3646.699951171875,
+          "distance": -39.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 4157.7001953125,
+          "distance": -550.500244140625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 3425.199951171875,
+          "distance": 182.0,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 3665.800048828125,
+          "distance": -58.60009765625,
+          "swept_today": false
+        }
+      ],
+      "headline": "Why 10-year yields and gold are ignoring the Cuba strikes"
+    },
+    {
+      "key": "GOLD_SPOT",
+      "label": "Gold Spot",
+      "ok": true,
+      "ticker_used": "GC=F",
+      "spot": 3607.199951171875,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 3677.60009765625,
+          "distance": -70.400146484375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 3621.39990234375,
+          "distance": -14.199951171875,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 3646.699951171875,
+          "distance": -39.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 3708.0,
+          "distance": -100.800048828125,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 3581.60009765625,
+          "distance": 25.599853515625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 3646.699951171875,
+          "distance": -39.5,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 4157.7001953125,
+          "distance": -550.500244140625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 3425.199951171875,
+          "distance": 182.0,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 3665.800048828125,
+          "distance": -58.60009765625,
+          "swept_today": false
+        }
+      ],
+      "headline": "Why 10-year yields and gold are ignoring the Cuba strikes"
+    },
+    {
+      "key": "SILVER_FUT",
+      "label": "Silver Futures",
+      "ok": true,
+      "ticker_used": "SI=F",
+      "spot": 42.07500076293945,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 42.435001373291016,
+          "distance": -0.3600006103515625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 42.28499984741211,
+          "distance": -0.20999908447265625,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 42.42399978637695,
+          "distance": -0.3489990234375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 42.71500015258789,
+          "distance": -0.6399993896484375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 40.7599983215332,
+          "distance": 1.31500244140625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 42.42399978637695,
+          "distance": -0.3489990234375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 53.209999084472656,
+          "distance": -11.134998321533203,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 40.051998138427734,
+          "distance": 2.0230026245117188,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 42.917999267578125,
+          "distance": -0.8429985046386719,
+          "swept_today": false
+        }
+      ],
+      "headline": "BC-Gold-Silver"
+    },
+    {
+      "key": "SILVER_SPOT",
+      "label": "Silver Spot",
+      "ok": true,
+      "ticker_used": "SI=F",
+      "spot": 42.07500076293945,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 42.435001373291016,
+          "distance": -0.3600006103515625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 42.28499984741211,
+          "distance": -0.20999908447265625,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 42.42399978637695,
+          "distance": -0.3489990234375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 42.71500015258789,
+          "distance": -0.6399993896484375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 40.7599983215332,
+          "distance": 1.31500244140625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 42.42399978637695,
+          "distance": -0.3489990234375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 53.209999084472656,
+          "distance": -11.134998321533203,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 40.051998138427734,
+          "distance": 2.0230026245117188,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 42.917999267578125,
+          "distance": -0.8429985046386719,
+          "swept_today": false
+        }
+      ],
+      "headline": "BC-Gold-Silver"
+    },
+    {
+      "key": "OIL_FUT",
+      "label": "WTI Crude Oil Futures",
+      "ok": true,
+      "ticker_used": "CL=F",
+      "spot": 80.0999984741211,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 81.43000030517578,
+          "distance": -1.3300018310546875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 80.23999786376953,
+          "distance": -0.1399993896484375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 80.93000030517578,
+          "distance": -0.8300018310546875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 85.08000183105469,
+          "distance": -4.980003356933594,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 80.23999786376953,
+          "distance": -0.1399993896484375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 80.93000030517578,
+          "distance": -0.8300018310546875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 102.75,
+          "distance": -22.650001525878906,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 79.06999969482422,
+          "distance": 1.029998779296875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 82.4000015258789,
+          "distance": -2.3000030517578125,
+          "swept_today": false
+        }
+      ],
+      "headline": "Diesel falls below $5 a gallon for first time in five months"
+    },
+    {
+      "key": "EURUSD",
+      "label": "EUR/USD",
+      "ok": true,
+      "ticker_used": "EURUSD=X",
+      "spot": 1.0672358274459839,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 1.071926236152649,
+          "distance": -0.004690408706665039,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 1.0673155784606934,
+          "distance": -7.975101470947266e-05,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 1.067463755607605,
+          "distance": -0.00022792816162109375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Week High",
+          "value": 1.0720411539077759,
+          "distance": -0.004805326461791992,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 1.0664619207382202,
+          "distance": 0.0007739067077636719,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 1.067463755607605,
+          "distance": -0.00022792816162109375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month High",
+          "value": 1.1275228261947632,
+          "distance": -0.0602869987487793,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 1.0866022109985352,
+          "distance": -0.01936638355255127,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 1.0933263301849365,
+          "distance": -0.026090502738952637,
+          "swept_today": false
+        }
+      ],
+      "headline": "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus"
+    },
+    {
+      "key": "GBPUSD",
+      "label": "GBP/USD",
+      "ok": true,
+      "ticker_used": "GBPUSD=X",
+      "spot": 1.2772860527038574,
+      "bias": "neutral",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 1.2822813987731934,
+          "distance": -0.0049953460693359375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 1.2749735116958618,
+          "distance": 0.0023125410079956055,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 1.275022268295288,
+          "distance": 0.002263784408569336,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 1.2822813987731934,
+          "distance": -0.0049953460693359375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 1.2731878757476807,
+          "distance": 0.004098176956176758,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 1.275022268295288,
+          "distance": 0.002263784408569336,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 1.35023832321167,
+          "distance": -0.0729522705078125,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 1.3013207912445068,
+          "distance": -0.024034738540649414,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 1.3096497058868408,
+          "distance": -0.0323636531829834,
+          "swept_today": false
+        }
+      ],
+      "headline": "US Dollar Price Forecast: DXY Holds 106.07 Before Fed Minutes as EUR/USD, GBP/USD Slip"
+    },
+    {
+      "key": "USDJPY",
+      "label": "USD/JPY",
+      "ok": true,
+      "ticker_used": "USDJPY=X",
+      "spot": 162.6840057373047,
+      "bias": "bullish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 161.94500732421875,
+          "distance": 0.7389984130859375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 161.51400756835938,
+          "distance": 1.1699981689453125,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 161.60899353027344,
+          "distance": 1.07501220703125,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 162.19000244140625,
+          "distance": 0.4940032958984375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 160.78199768066406,
+          "distance": 1.902008056640625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 161.49600219726562,
+          "distance": 1.1880035400390625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 160.17599487304688,
+          "distance": 2.5080108642578125,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 157.41900634765625,
+          "distance": 5.2649993896484375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 159.56100463867188,
+          "distance": 3.1230010986328125,
+          "swept_today": false
+        }
+      ],
+      "headline": "No headline available"
+    },
+    {
+      "key": "BTC",
+      "label": "Bitcoin",
+      "ok": true,
+      "ticker_used": "BTC-USD",
+      "spot": 48689.33984375,
+      "bias": "bearish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 50279.94921875,
+          "distance": -1590.609375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 48911.80859375,
+          "distance": -222.46875,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 49236.98828125,
+          "distance": -547.6484375,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Week High",
+          "value": 50651.15625,
+          "distance": -1961.81640625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 44472.08984375,
+          "distance": 4217.25,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 49856.12890625,
+          "distance": -1166.7890625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 81079.7890625,
+          "distance": -32390.44921875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 55149.56640625,
+          "distance": -6460.2265625,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 59535.66015625,
+          "distance": -10846.3203125,
+          "swept_today": false
+        }
+      ],
+      "headline": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further"
+    },
+    {
+      "key": "US10Y_YIELD",
+      "label": "US 10-Year Treasury Yield",
+      "ok": true,
+      "ticker_used": "^TNX",
+      "spot": 5.0360002517700195,
+      "bias": "bullish",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 5.035999774932861,
+          "distance": 4.76837158203125e-07,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 5.01800012588501,
+          "distance": 0.018000125885009766,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 5.0279998779296875,
+          "distance": 0.008000373840332031,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Week High",
+          "value": 5.041999816894531,
+          "distance": -0.005999565124511719,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 5.000999927520752,
+          "distance": 0.03500032424926758,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 5.0279998779296875,
+          "distance": 0.008000373840332031,
+          "swept_today": true
+        },
+        {
+          "name": "Prior Month High",
+          "value": 5.173999786376953,
+          "distance": -0.1379995346069336,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 4.801000118255615,
+          "distance": 0.2350001335144043,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 4.922999858856201,
+          "distance": 0.11300039291381836,
+          "swept_today": false
+        }
+      ],
+      "headline": "Canadian Stock Market Today: TSX Futures Edge Higher On Softer US Inflation Signal"
+    },
+    {
+      "key": "US10Y_NOTE_FUT",
+      "label": "US 10-Year T-Note Futures",
+      "ok": true,
+      "ticker_used": "ZN=F",
+      "spot": 105.9375,
+      "bias": "neutral",
+      "levels": [
+        {
+          "name": "Prior Day High",
+          "value": 106.03125,
+          "distance": -0.09375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Low",
+          "value": 105.8125,
+          "distance": 0.125,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Day Close",
+          "value": 105.890625,
+          "distance": 0.046875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week High",
+          "value": 106.421875,
+          "distance": -0.484375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Low",
+          "value": 105.796875,
+          "distance": 0.140625,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Week Close",
+          "value": 105.890625,
+          "distance": 0.046875,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month High",
+          "value": 107.53125,
+          "distance": -1.59375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Low",
+          "value": 105.078125,
+          "distance": 0.859375,
+          "swept_today": false
+        },
+        {
+          "name": "Prior Month Close",
+          "value": 106.609375,
+          "distance": -0.671875,
+          "swept_today": false
+        }
+      ],
+      "headline": "Treasury yields continue to rise as Wall Street calls out Fed's 'inflation credibility shock'"
+    }
+  ],
+  "top_setups": [
+    {
+      "key": "EURUSD",
+      "label": "EUR/USD",
+      "bias": "bearish",
+      "spot": 1.0672358274459839,
+      "target_level": "Prior Week Low",
+      "target_value": 1.0664619207382202,
+      "distance": 0.0007739067077636719
+    },
+    {
+      "key": "US10Y_YIELD",
+      "label": "US 10-Year Treasury Yield",
+      "bias": "bullish",
+      "spot": 5.0360002517700195,
+      "target_level": "Prior Week Low",
+      "target_value": 5.000999927520752,
+      "distance": 0.03500032424926758
+    }
+  ]
+}
