@@ -2,7 +2,10 @@
   "date": "2026-12-31",
   "triggered": {
     "NQ": [],
-    "DXY": [],
+    "DXY": [
+      "Prior Day High",
+      "Prior Day Close"
+    ],
     "GOLD_FUT": [],
     "GOLD_SPOT": [],
     "SILVER_FUT": [],
@@ -12,7 +15,9 @@
       "Prior Day Low"
     ],
     "GBPUSD": [
-      "Prior Day Low"
+      "Prior Day Low",
+      "Prior Day Close",
+      "Prior Week Low"
     ],
     "USDJPY": [],
     "BTC": [],
