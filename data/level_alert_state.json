@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "triggered": {
     "NQ": [],
     "DXY": [],
@@ -14,20 +14,9 @@
     "OIL_FUT": [
       "Prior Week Close"
     ],
-    "EURUSD": [
-      "Prior Day Low",
-      "Prior Month Low"
-    ],
-    "GBPUSD": [
-      "Prior Day Low",
-      "Prior Month Low"
-    ],
-    "USDJPY": [
-      "Prior Day High",
-      "Prior Month High",
-      "Prior Day Close",
-      "Prior Month Close"
-    ],
+    "EURUSD": [],
+    "GBPUSD": [],
+    "USDJPY": [],
     "BTC": [],
     "US10Y_YIELD": [],
     "US10Y_NOTE_FUT": []
